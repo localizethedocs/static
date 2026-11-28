@@ -306,6 +306,18 @@
       <td>By <a href="https://github.com/abravalheri">Anderson Bravalheri</a>, licensed under <a href="https://opensource.org/license/mit/">MIT</a>.</td>
     </tr>
     <tr>
+      <td><code>logo/snapcraft-dark.svg</code></td>
+      <td><img src="logo/snapcraft-dark.svg" alt="snap-dark" width="100"/></td>
+      <td><a href="https://canonical.design/brand/resources">Link</a></td>
+      <td>Snapcraft is a <a href="https://canonical.com/legal/trademarks">registered trademark of Canonical Limited</a>.</td>
+    </tr>
+    <tr>
+      <td><code>logo/snapcraft-light.svg</code></td>
+      <td><img src="logo/snapcraft-light.svg" alt="snap-light" width="100"/></td>
+      <td><a href="https://canonical.design/brand/resources">Link</a></td>
+      <td>Snapcraft is a <a href="https://canonical.com/legal/trademarks">registered trademark of Canonical Limited</a>.</td>
+    </tr>
+    <tr>
       <td><code>logo/solidity-dark.svg</code></td>
       <td><img src="logo/solidity-dark.svg" alt="solidity-dark" width="200"/></td>
       <td><a href="https://github.com/argotorg/solidity/blob/11be2f4881d1644f15b026d1022388f06a034a34/docs/_static/img/logo-dark.svg">Link</a></td>
