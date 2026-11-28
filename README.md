@@ -336,6 +336,18 @@
       <td>By <a href="https://github.com/calmh">Jakob Borg</a> and <a href="https://github.com/gillisig">Gilli Sigurdsson</a>, licensed under <a href="https://www.mozilla.org/en-US/MPL/2.0/">MPL 2.0</a>.</td>
     </tr>
     <tr>
+      <td><code>logo/ubuntu-dark.svg</code></td>
+      <td><img src="logo/ubuntu-dark.svg" alt="ubuntu-dark" width="100"/></td>
+      <td><a href="https://canonical.design/brand/resources">Link</a></td>
+      <td>Ubuntu is a <a href="https://canonical.com/legal/trademarks">registered trademark of Canonical Limited</a>.</td>
+    </tr>
+    <tr>
+      <td><code>logo/ubuntu-light.svg</code></td>
+      <td><img src="logo/ubuntu-light.svg" alt="ubuntu-light" width="100"/></td>
+      <td><a href="https://canonical.design/brand/resources">Link</a></td>
+      <td>Ubuntu is a <a href="https://canonical.com/legal/trademarks">registered trademark of Canonical Limited</a>.</td>
+    </tr>
+    <tr>
       <td><code>logo/urllib3-dark.svg</code></td>
       <td><img src="logo/urllib3-dark.svg" alt="urllib3-dark" width="200"/></td>
       <td><a href="https://github.com/urllib3/urllib3/blob/993bcb778615116d910ae187c7bdab1389dbb240/docs/_static/dark-logo.svg">Link</a></td>
